@@ -2,6 +2,8 @@
 
 Weather Plus is a Cinnamon desktop desklet that shows current conditions and up to seven days of forecasts. Set its width and height once, and it keeps its place on your desktop as the weather changes.
 
+![Weather Plus showing current conditions in Rijswijk and a five-day forecast](screenshots/weather-plus.png)
+
 Cinnamon lists the desklet under its Dutch name, **Weer Plus**. Its identifier is `weather@nard`.
 
 ## Installation
