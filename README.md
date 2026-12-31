@@ -4,14 +4,12 @@ Weather Plus is a Cinnamon desktop desklet that shows current conditions and up 
 
 ![Weather Plus showing current conditions in Rijswijk and a five-day forecast](screenshots/weather-plus.png)
 
-Cinnamon lists the desklet under its Dutch name, **Weer Plus**. Its identifier is `weather@nard`.
-
 ## Installation
 
 1. Download **WeatherPlus.zip** from the **Releases** section of this repository.
 2. Extract the archive into `~/.local/share/cinnamon/desklets/`. In the file manager, press **Ctrl+H** to show hidden folders.
 3. Check that the file `~/.local/share/cinnamon/desklets/weather@nard/desklet.js` exists. Keep the folder name `weather@nard` unchanged.
-4. Open **System Settings → Desklets → Manage**, select **Weer Plus** and click **+** to add it to your desktop.
+4. Open **System Settings → Desklets → Manage**, select **Weather Plus** and click **+** to add it to your desktop.
 
 If the desklet does not appear, close and reopen the Desklets window. If necessary, sign out and back in.
 
